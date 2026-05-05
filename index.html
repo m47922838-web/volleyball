@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="ru">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>KANT VOLLEYBALL - Академия Волейбола</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;family=Inter:wght@400;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#e1e2e4",
+                        "surface": "#f8f9fb",
+                        "secondary-fixed-dim": "#ffb95f",
+                        "surface-tint": "#4059aa",
+                        "surface-container-low": "#f3f4f6",
+                        "surface-container-high": "#e7e8ea",
+                        "surface-container": "#edeef0",
+                        "on-tertiary-container": "#87b2c8",
+                        "outline-variant": "#c5c5d3",
+                        "primary-fixed-dim": "#b6c4ff",
+                        "primary": "#00236f",
+                        "on-surface-variant": "#444651",
+                        "surface-dim": "#d9dadc",
+                        "secondary-fixed": "#ffddb8",
+                        "tertiary-fixed": "#bee9ff",
+                        "surface-bright": "#f8f9fb",
+                        "on-primary-fixed-variant": "#264191",
+                        "tertiary-fixed-dim": "#a1cde3",
+                        "primary-container": "#1e3a8a",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#684000",
+                        "inverse-on-surface": "#f0f1f3",
+                        "tertiary": "#002e3e",
+                        "on-tertiary": "#ffffff",
+                        "secondary-container": "#fea619",
+                        "on-error": "#ffffff",
+                        "inverse-primary": "#b6c4ff",
+                        "on-tertiary-fixed-variant": "#1e4c5f",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#e1e2e4",
+                        "secondary": "#855300",
+                        "on-secondary-fixed-variant": "#653e00",
+                        "on-primary-container": "#90a8ff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#001f2a",
+                        "tertiary-container": "#164558",
+                        "on-background": "#191c1e",
+                        "outline": "#757682",
+                        "inverse-surface": "#2e3132",
+                        "background": "#f8f9fb",
+                        "primary-fixed": "#dce1ff",
+                        "on-primary-fixed": "#00164e",
+                        "on-surface": "#191c1e",
+                        "error": "#ba1a1a",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#2a1700"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin": "32px",
+                        "base": "8px",
+                        "gutter": "24px",
+                        "section-padding": "80px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Inter"],
+                        "h1": ["Lexend"],
+                        "h2": ["Lexend"],
+                        "body-md": ["Inter"],
+                        "h3": ["Lexend"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["14px", { "lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "h1": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "h2": ["36px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "h3": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .slanted-bg {
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+        }
+
+        .slanted-divider {
+            clip-path: polygon(0 15%, 100% 0, 100% 100%, 0 100%);
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background font-body-md">
+    <!-- Header (TopAppBar) -->
+    <header
+        class="fixed top-0 w-full z-50 bg-white/90 dark:bg-slate-950/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-sm">
+        <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto w-full">
+            <div class="text-2xl font-black text-blue-900 dark:text-white italic font-h1">KANT VOLLEYBALL</div>
+            <nav class="hidden md:flex gap-8 font-lexend font-medium uppercase tracking-wider text-sm">
+                <a class="text-slate-700 dark:text-slate-300 hover:text-orange-500 transition-all duration-300"
+                    href="#about">о нас</a>
+                <a class="text-slate-700 dark:text-slate-300 hover:text-orange-500 transition-all duration-300"
+                    href="#benefits">Преимущества</a>
+                <a class="text-slate-700 dark:text-slate-300 hover:text-orange-500 transition-all duration-300"
+                    href="#programs">Программы</a>
+                <a class="text-slate-700 dark:text-slate-300 hover:text-orange-500 transition-all duration-300"
+                    href="#schedule">Расписание</a>
+                <a class="text-slate-700 dark:text-slate-300 hover:text-orange-500 transition-all duration-300"
+                    href="#gallery">Галерея</a>
+                <a class="text-slate-700 dark:text-slate-300 hover:text-orange-500 transition-all duration-300"
+                    href="#contact">Контакты</a>
+            </nav>
+            <button
+                class="bg-secondary-container text-on-secondary px-6 py-2 rounded-full font-label-caps hover:opacity-80 transition-all shadow-md">Join
+                Academy</button>
+        </div>
+    </header>
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center overflow-hidden bg-primary slanted-bg">
+        <div class="absolute inset-0 z-0">
+            <img class="w-full h-full object-cover opacity-40 mix-blend-overlay"
+                data-alt="A professional volleyball match captured in high-action, showing a player mid-air executing a powerful spike. The arena is brightly lit with high-contrast cinematic lighting that emphasizes the athlete's focus and physical power. The overall aesthetic is modern and athletic, featuring the brand's signature deep blue and white tones with energetic orange reflections on the court surface."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuADKzOYYU6QCuUi9fWT5h963IFJ6hEh7estehuJfVsuLvs-qvgCXnEqss70Rb_agMQ4dk0R-Qm53BAkEk73hWfNaERodFdWzKp20cFZIuOKY5rwG0DYIgXf1ngMSsfb4NTcbjlFmS7XwrKehEn0D27WaYsPFQ1vWunPTTvcs_joiqKpcx2h0gCW-2tKoWnKlYHv5rht2PXD79kOgkKaiM0AXGg6s-DROcalmpT46_xHK-qeactEQQKDSIl09hOjxtHhA4LsEB9yOw5r" />
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+            <div class="max-w-2xl text-white">
+                <span
+                    class="inline-block px-4 py-1 bg-secondary-container rounded-full text-white font-label-caps mb-6">PREMIER
+                    ACADEMY</span>
+                <h1 class="font-h1 text-h1 mb-6 leading-tight">Волейбольная академия в Канте</h1>
+                <p class="font-body-lg text-body-lg mb-10 text-primary-fixed-dim">Тренировки для всех уровней — от
+                    новичка до продвинутого. Мы формируем характер через спорт и командную работу.</p>
+                <div class="flex gap-4">
+                    <a class="bg-secondary-container text-on-secondary px-10 py-4 rounded-full font-h3 text-lg hover:translate-y-[-4px] transition-all shadow-xl"
+                        href="#contact">Записаться на тренировку</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About Us Section -->
+    <section class="py-section-padding bg-surface" id="about">
+        <div class="max-w-7xl mx-auto px-8 grid md:grid-cols-2 gap-16 items-center">
+            <div class="space-y-6">
+                <h2 class="font-h2 text-h2 text-primary">Развитие, дисциплина и командный дух</h2>
+                <div class="h-1 w-20 bg-secondary-container"></div>
+                <p class="font-body-lg text-on-surface-variant">В Kant Volleyball Academy мы верим, что спорт — это не
+                    только физическое развитие, но и школа жизни. Наши программы направлены на развитие лидерских
+                    качеств, умение работать в команде и достижение личных высот.</p>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary-container">check_circle</span>
+                        <span class="font-body-md font-semibold">Профессиональная база тренировок</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary-container">check_circle</span>
+                        <span class="font-body-md font-semibold">Формирование чемпионского мышления</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-secondary-container">check_circle</span>
+                        <span class="font-body-md font-semibold">Поддержка на каждом этапе роста</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="relative">
+                <div class="absolute -top-4 -left-4 w-full h-full border-4 border-secondary-container rounded-xl z-0">
+                </div>
+                <img class="relative z-10 w-full rounded-xl shadow-2xl h-[500px] object-cover"
+                    data-alt="A professional volleyball coach in high-quality athletic gear providing tactical instructions to a young player on a bright indoor court. The lighting is clean and professional, creating a motivating atmosphere. The scene captures a moment of focused discipline and mentorship, with a color palette dominated by deep athletic blues and pristine whites."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR-0z_HX0iZdIxxPR3WgoRNMp6U7183M9WP-6S8FIlwROvXx8j9Bu2gE4lrjH1UG9VXp4K1IUvWgiyPLzTWKHHWzHxW55u-o6tcYuGpNIjZRbb0jBHxDtFzmwr9EgMDXkm87eEYOwDGaRcvjSg_Wvk5k6_JbAOrJmNN8GwRpE_C6hIfMZgjgDPkoYzXGZ6qfHMdrp59r3o0vZ_Z2vf90p5LHFCCt3d3CbjdfGK-j5NkqtxHnY6m2ksDPItSD0Jsr9V8yS3ObswY2MI" />
+            </div>
+        </div>
+    </section>
+    <!-- Benefits Section -->
+    <section class="py-section-padding bg-primary text-white slanted-divider" id="benefits">
+        <div class="max-w-7xl mx-auto px-8 mt-12">
+            <div class="text-center mb-16">
+                <h2 class="font-h2 text-h2 mb-4">Почему выбирают нас</h2>
+                <p class="text-primary-fixed-dim">Преимущества обучения в нашей академии</p>
+            </div>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div
+                    class="bg-primary-container p-8 rounded-xl hover:translate-y-[-8px] transition-all duration-300 border border-on-primary-container/20">
+                    <span class="material-symbols-outlined text-5xl text-secondary-container mb-6">sports_score</span>
+                    <h3 class="font-h3 text-h3 mb-3">Опытный тренер</h3>
+                    <p class="text-sm opacity-80">Мастера спорта с многолетним опытом подготовки профессиональных
+                        игроков.</p>
+                </div>
+                <div
+                    class="bg-primary-container p-8 rounded-xl hover:translate-y-[-8px] transition-all duration-300 border border-on-primary-container/20">
+                    <span class="material-symbols-outlined text-5xl text-secondary-container mb-6">person_pin</span>
+                    <h3 class="font-h3 text-h3 mb-3">Индивидуальный подход</h3>
+                    <p class="text-sm opacity-80">Адаптация нагрузки под ваш текущий уровень и цели развития.</p>
+                </div>
+                <div
+                    class="bg-primary-container p-8 rounded-xl hover:translate-y-[-8px] transition-all duration-300 border border-on-primary-container/20">
+                    <span class="material-symbols-outlined text-5xl text-secondary-container mb-6">groups</span>
+                    <h3 class="font-h3 text-h3 mb-3">Дружелюбная атмосфера</h3>
+                    <p class="text-sm opacity-80">Команда единомышленников и поддержка на пути к успеху.</p>
+                </div>
+                <div
+                    class="bg-primary-container p-8 rounded-xl hover:translate-y-[-8px] transition-all duration-300 border border-on-primary-container/20">
+                    <span class="material-symbols-outlined text-5xl text-secondary-container mb-6">trending_up</span>
+                    <h3 class="font-h3 text-h3 mb-3">Быстрый прогресс</h3>
+                    <p class="text-sm opacity-80">Видимые результаты уже после первых недель систематических занятий.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Programs Section -->
+    <section class="py-section-padding bg-surface" id="programs">
+        <div class="max-w-7xl mx-auto px-8">
+            <h2 class="font-h2 text-h2 text-primary text-center mb-16">Наши программы</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Program Card 1 -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden shadow-md border border-outline-variant group hover:shadow-xl transition-all">
+                    <div class="h-48 bg-primary relative overflow-hidden">
+                        <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 opacity-80"
+                            data-alt="A group of enthusiastic children between 8 and 14 years old practicing volleyball fundamentals in a bright, modern sports hall. The lighting is soft and cheerful, highlighting the fun and social aspect of the training. The colors are vibrant with a professional touch of navy blue academy uniforms."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNXmeCUNuPbR29zAcOPdQSvDMWr_wHckpBJxbsIkry1w4H0DsWSdbw7XDNRBRK6_drmH0J_vd9xeyp3c3ApzJtcADUH-LrfBvbxIrYHpItmKvtrPx0e0DR5qqSkLj1w6--BUYPEqLwTL6c_7c88ffWo8QjmdZQC4dogwuCeWojj1r4rmqlMY9xz-ZrUEZ1JlV_YdZ5K83Iw2_CfBNZYUX8mRY4P1NBDuimzWQkR9sANTiHfIciWhDt_9wLuuq7lXWcyGv1gkwFcTEA" />
+                        <div
+                            class="absolute top-4 left-4 bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full text-xs font-bold uppercase">
+                            Junior</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-h3 text-h3 text-primary mb-2">Детские группы</h3>
+                        <p class="font-label-caps text-secondary mb-4">(8-14 лет)</p>
+                        <p class="font-body-md text-on-surface-variant mb-6">Развитие координации, базовой техники и
+                            любви к спорту в игровой форме.</p>
+                        <button
+                            class="w-full py-3 border-2 border-primary text-primary font-bold rounded-full hover:bg-primary hover:text-white transition-colors">Подробнее</button>
+                    </div>
+                    <div class="h-4 bg-primary"></div>
+                </div>
+                <!-- Program Card 2 -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden shadow-md border border-outline-variant group hover:shadow-xl transition-all">
+                    <div class="h-48 bg-primary relative overflow-hidden">
+                        <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 opacity-80"
+                            data-alt="Teenagers aged 15-18 engaged in a high-intensity volleyball drill, focused on jumping and spiking techniques. The lighting is dynamic and directional, emphasizing the athletic motion and competitive spirit. The scene is modern, set in a well-equipped gym with deep blue wall accents."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCs8ZfoW_oIEmJPA-DiLyKLsRajtcCg3m7FVB9Fe4HK36g-7I7PAD3R9KPhZY9G9cfjABIyb99JEUjohPtwqcshuJvjb93SfVKhQtDvHrbj8zYt0O1-QwraiqZJTunA59mfZzT6MINDMRK0mF3OvIzV_mKkXeDA8U_QTcZasfj3-e9ac8QYpB7cFAoHAwrjlOb7V07PENbNX9B_0BlQaPwyf0dTx_czKxnV6RaDSo4QwmCEcKSi1EbSqambOymHgJPhoP1D_EZdsOSz" />
+                        <div
+                            class="absolute top-4 left-4 bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full text-xs font-bold uppercase">
+                            Varsity</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-h3 text-h3 text-primary mb-2">Подростковые группы</h3>
+                        <p class="font-label-caps text-secondary mb-4">(15-18 лет)</p>
+                        <p class="font-body-md text-on-surface-variant mb-6">Интенсивная подготовка, тактический разбор
+                            игры и участие в турнирах.</p>
+                        <button
+                            class="w-full py-3 border-2 border-primary text-primary font-bold rounded-full hover:bg-primary hover:text-white transition-colors">Подробнее</button>
+                    </div>
+                    <div class="h-4 bg-primary"></div>
+                </div>
+                <!-- Program Card 3 -->
+                <div
+                    class="bg-white rounded-2xl overflow-hidden shadow-md border border-outline-variant group hover:shadow-xl transition-all">
+                    <div class="h-48 bg-primary relative overflow-hidden">
+                        <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 opacity-80"
+                            data-alt="Adults in an evening volleyball training session, focusing on teamwork and strategy. The lighting is warm and professional, creating a high-energy but welcoming atmosphere for recreational athletes. The setting features clean architectural lines and a minimalist sports interior."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyo8hqYjsWovph542rfGoe6-8L4iT0L1MEjuV7NLSrtacNPRDO9AsBckmU1jDUfbl71i0LkaC6dmeg-zf_7R3m9lMOLDIrGzg6-lV5fjFT4LsDCKe8PhthvpGiQhVRG3GAE7bRyfXmwMYSJpLWooM5EunGAg5kURBLx7HOSGXrHpmlXKgw9__0aykWQrVIoYekaEaKkCSWB3vfG9h5UMijW2CdA0kYigeGBvY_ODGY6Zk9ojGVBZJAfobt2Ay4Z5e8BLzHexdBOjUR" />
+                        <div
+                            class="absolute top-4 left-4 bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full text-xs font-bold uppercase">
+                            Elite</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-h3 text-h3 text-primary mb-2">Взрослые тренировки</h3>
+                        <p class="font-label-caps text-secondary mb-4">(18+)</p>
+                        <p class="font-body-md text-on-surface-variant mb-6">Тренировки для поддержания формы, улучшения
+                            навыков и любительских лиг.</p>
+                        <button
+                            class="w-full py-3 border-2 border-primary text-primary font-bold rounded-full hover:bg-primary hover:text-white transition-colors">Подробнее</button>
+                    </div>
+                    <div class="h-4 bg-primary"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Schedule Section -->
+    <section class="py-section-padding bg-surface-container-low" id="schedule">
+        <div class="max-w-7xl mx-auto px-8">
+            <h2 class="font-h2 text-h2 text-primary text-center mb-16">Расписание тренировок</h2>
+            <div class="overflow-hidden rounded-2xl shadow-lg border border-outline-variant bg-white">
+                <table class="w-full text-left">
+                    <thead>
+                        <tr class="bg-primary text-white font-h3">
+                            <th class="p-6">Группа</th>
+                            <th class="p-6">Пн, Ср, Пт</th>
+                            <th class="p-6">Вт, Чт, Сб</th>
+                            <th class="p-6">Вск</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-outline-variant">
+                        <tr class="hover:bg-surface-container-high transition-colors">
+                            <td class="p-6 font-bold text-primary">Детские (8-14)</td>
+                            <td class="p-6">15:00 - 16:30</td>
+                            <td class="p-6">10:00 - 11:30</td>
+                            <td class="p-6 italic opacity-60">Выходной</td>
+                        </tr>
+                        <tr class="hover:bg-surface-container-high transition-colors">
+                            <td class="p-6 font-bold text-primary">Подростковые (15-18)</td>
+                            <td class="p-6">16:30 - 18:30</td>
+                            <td class="p-6">16:00 - 18:00</td>
+                            <td class="p-6">12:00 - 14:00 (Игра)</td>
+                        </tr>
+                        <tr class="hover:bg-surface-container-high transition-colors">
+                            <td class="p-6 font-bold text-primary">Взрослые (18+)</td>
+                            <td class="p-6">19:00 - 21:00</td>
+                            <td class="p-6 italic opacity-60">По запросу</td>
+                            <td class="p-6">14:00 - 16:00 (Игра)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+    <!-- Gallery Section -->
+    <section class="py-section-padding" id="gallery">
+        <div class="max-w-7xl mx-auto px-8">
+            <h2 class="font-h2 text-h2 text-primary text-center mb-16">Галерея академии</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                <div class="aspect-square overflow-hidden rounded-xl">
+                    <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                        data-alt="High-speed photograph of a volleyball player spiking the ball during a match, featuring intense focus and motion blur to capture the speed. The lighting is high-contrast, emphasizing the muscular definition and professional atmosphere of the Kant Volleyball academy."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJ9ywL8dJsQO-cpzITNZKcVFIPG16KIU3pDz5i_B3NFqmmr8TtCD3EydPs8gJ4BdMKNoQLAOmrV1bG8TZst6U-gH7ZxR2F0H9zPeR0uzDP9dhysRx_jBwzBwBclvNgKXHy_RryvIShnw-XRf9wFVFI7Np_BOV-XNJiC2lvkTstE-RlHqvry7yBuealWkUYzJAbsRn6dKzCIzSK-xl9bPSuKnhuu9Gqj3Xz31cSXeNmxq-ZAlsVdBKEuLK_octwnUI31MoiGwlITLh4" />
+                </div>
+                <div class="aspect-square overflow-hidden rounded-xl">
+                    <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                        data-alt="A diverse group of athletes celebrating a point victory on a modern indoor volleyball court. The scene is filled with joy and camaraderie, illuminated by bright, clear gym lighting. The academy's deep blue and orange color palette is visible in the surroundings."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSTNL0mWotGuNZ3nZZeweQkNsHBQ2KBp18brq2_g_uUnVzJyXcKRJN9JxbrNuGlJChuWqIVaAZ4Xx4ehvgsWhtemqjVGU4hxqjp5FXsbcNlykCGUugy1zK1ZvbV25CYNE38XjmLIbJTCC-OJEVlCRdlYba6DeXgHYgqz-_-cUSHNcqToIkVorwzBRZiGvJY4pQccrIZI_b6pVMFHbhdJhYt8abotqKM3aIQzDEptsOBL2RjnNIN9GUosP2zG7lxXkJ-a_FbeC3z434" />
+                </div>
+                <div class="aspect-square overflow-hidden rounded-xl">
+                    <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                        data-alt="Extreme close-up of a volleyball hitting the floor in slow-motion, with dust particles highlighted by a beam of sunlight in a high-end gym. The image conveys the power and impact of the game, following the minimalist and athletic aesthetic of the brand."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAinddplSnFkj_i6KykaWBIr0g1ZcPF6y8MbDR7aLiOk1T9qgRQazA_IV269H4lhpl9P1Mw7GZyXNoWfGl9HedHrJQ69Sngd8K2gVcy7a_wwglEJssuYlMKyqjllTNBTW2_C49LRYN9vlxyTcwYiLP42nJlQAax-iTVJUkF7JEaSnIXd2tVckHYgUNwwP8EwtccxCGxT9kB_e-oLWPJ8eoXHhnVg21pZobyA9M6LfT9KmC59bKVJB6e07MCzq8gpBnqf6xl754XX3k9" />
+                </div>
+                <div class="aspect-video col-span-2 overflow-hidden rounded-xl">
+                    <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                        data-alt="Wide shot of a full training session at Kant Volleyball Academy, showing multiple teams practicing on several courts. The facility is large, modern, and clean, with high ceilings and professional-grade lighting that creates a bright, motivating environment for athletes."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAZq3jO3WHxN5kwLeF4rnrVY8zOisqsE6MdB_nT3nxMCMRaAjaU4RySYiHHVXMaHQo0zLXdQ9PW5_PfxuZFLFxoN05OO3019lCeaGqFIhNMCIhorHyycgcEWooF4Jk5aOFcPJdTvtQpxacKVnm2KkQA2_YCnFYRY93ZtjGPngVQCRwXxEBeL84xJ6Zl3KDupAQQD9jt9kMCz2fMSKwOQEnjQLdkATVPJqBnZtlC9z3YB74N-lLsLx_Yk6wYYK4-jVfnZlue6-yl6er" />
+                </div>
+                <div class="aspect-square overflow-hidden rounded-xl">
+                    <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                        data-alt="Portrait of a young volleyball player in the academy uniform, looking determined and ready for training. The background is a soft-focus indoor court with the brand's blue and orange colors subtly integrated into the lighting and decor."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_cBzZPVsysQw5rdL2s_yJFRiM9ozz7gckpwzleg0xQGk5pkQNfdUyypvSTQDhsGq_L11s7tDHUVRkJ_V7dZMN4a0WommGhmMMt6YwHYx2cn08rkUlFA7bG0SEEaHtw5fYIr4F8sX4N7gzGT4nScSQ05vTqUL12fVL_Wc3KK3nBDmve-dAg9UwS-kBWK9Pc0X1FI8jpME8YwCXBU_Vnkq9AaXAGGsPnijMWGUpWcSOO3Dat6FJmkyPAT6j5n38w67JzYUxyO1o1DJj" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonials -->
+    <section class="py-section-padding bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-8">
+            <h2 class="font-h2 text-h2 text-center mb-16">Отзывы учеников</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-primary-container p-10 rounded-2xl border border-on-primary-container/20">
+                    <span class="material-symbols-outlined text-secondary-container text-4xl mb-4">format_quote</span>
+                    <p class="font-body-lg italic mb-8">"Лучшее решение за последний год — прийти сюда на тренировки.
+                        Тренеры действительно знают свое дело, а коллектив стал второй семьей. Прогресс почувствовал уже
+                        через месяц!"</p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center font-bold">
+                            А</div>
+                        <div>
+                            <p class="font-bold">Алексей Иванов</p>
+                            <p class="text-xs opacity-60">Взрослая группа</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-primary-container p-10 rounded-2xl border border-on-primary-container/20">
+                    <span class="material-symbols-outlined text-secondary-container text-4xl mb-4">format_quote</span>
+                    <p class="font-body-lg italic mb-8">"Сын в восторге от тренировок! Стало больше дисциплины, нашел
+                        новых друзей. Очень радует профессиональный подход и чистота в зале. Всем рекомендую Kant
+                        Volleyball."</p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center font-bold">
+                            Е</div>
+                        <div>
+                            <p class="font-bold">Елена Садыкова</p>
+                            <p class="text-xs opacity-60">Родитель (Детская группа)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact & Map Section -->
+    <section class="py-section-padding bg-surface" id="contact">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="font-h2 text-h2 text-primary mb-8">Свяжитесь с нами</h2>
+                    <p class="font-body-lg text-on-surface-variant mb-10">Готовы начать свой путь в волейболе? Напишите
+                        нам или оставьте заявку, и мы подберем для вас оптимальную группу.</p>
+                    <div class="space-y-6 mb-10">
+                        <div class="flex items-center gap-4">
+                            <div
+                                class="w-12 h-12 bg-primary-fixed rounded-xl flex items-center justify-center text-primary">
+                                <span class="material-symbols-outlined">расположение</span>
+                            </div>
+                            <div>
+                                <p class="font-label-caps text-secondary text-xs">АДРЕС</p>
+                                <p class="font-bold">Кыргызская Республика, г. Кант</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div
+                                class="w-12 h-12 bg-primary-fixed rounded-xl flex items-center justify-center text-primary">
+                                <span class="material-symbols-outlined">вызов</span>
+                            </div>
+                            <div>
+                                <p class="font-label-caps text-secondary text-xs">ТЕЛЕФОН</p>
+                                <p class="font-bold">+996 (555) 123-456</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a class="inline-flex items-center gap-3 bg-[#25D366] text-white px-10 py-5 rounded-full font-h3 text-xl hover:shadow-lg transition-all"
+                        href="https://wa.me/996555123456">
+                        <svg class="w-8 h-8 fill-current" viewbox="0 0 24 24">
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.94 3.659 1.437 5.63 1.438h.008c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z">
+                            </path>
+                        </svg>
+                        Написать в WhatsApp
+                    </a>
+                </div>
+                <div class="rounded-3xl overflow-hidden shadow-2xl border-8 border-white h-[450px]">
+                    <img class="w-full h-full object-cover"
+                        data-alt="A stylized map representation showing the city of Kant, Kyrgyzstan. The map aesthetic is modern and minimalist, utilizing the brand's primary navy blue for water and landmarks, and bright orange pins to mark the Kant Volleyball Academy locations. The lighting is clean, like a professional digital interface."
+                        data-location="Kant, Kyrgyzstan"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTO9uHN20bzSPuazJmzc3zIupQVzqGIIWAM0QWblisFfBuccHVQy3out029lprgpJNWgCZLVyE0WpGXVEbgWGQTMQzaF9XqQ9gZowhz8pbCrOcNKH8LzTWgLo7J4-C2K7fZxdfIcEpLirH9HiIyesP04HGzyKnfUKXZv_GcIbLaoR2EXJcWTj8sMq2awIZ9PgVWUZmu3P8XgQ6Of0ItX4vBgDOQXD-X5JqoCE2oO7tvAx7WmGbC9hW3QJEuNgh3TrgGdMo951h5dgr" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-blue-900 dark:bg-slate-950 w-full py-12 px-8 border-t border-blue-800 dark:border-slate-800">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-6 max-w-7xl mx-auto w-full">
+            <div class="font-bold text-orange-500 font-h1 text-xl">KANT VOLLEYBALL</div>
+            <p class="font-lexend text-sm text-white">© 2026 Kant Volleyball Academy. Кыргызская Республика.</p>
+            <div class="flex gap-6">
+                <a class="text-slate-300 hover:text-white transition-transform hover:translate-x-1 font-lex text-sm"
+                    href="#">Privacy</a>
+                <a class="text-slate-300 hover:text-white transition-transform hover:translate-x-1 font-lex text-sm"
+                    href="#">Terms</a>
+                <a class="text-slate-300 hover:text-white transition-transform hover:translate-x-1 font-lex text-sm"
+                    href="#">Location</a>
+                <a class="text-orange-400 font-bold font-lex text-sm" href="#">WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
